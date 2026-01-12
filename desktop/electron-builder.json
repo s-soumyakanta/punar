@@ -1,0 +1,14 @@
+{
+  "appId": "app.punar.desktop",
+  "productName": "Punar",
+  "directories": { "output": "release" },
+  "icon":"./logo.png",
+  "files": [
+    "dist-electron",
+    "dist-react",
+    "backend/**/*"
+  ],
+  "win": {"target": ["portable","msi"]},
+  "mac": { "target": "dmg" },
+  "linux": { "target": ["AppImage"], "category":"Utility" }
+}
